@@ -1,0 +1,3 @@
+===📋 | ''' Club des Jacobins''' ===
+
+La société des Amis de la Constitution, autrement appeler Le Club des Jacobins et l'un des club les plus celebre de la revolution Francaise. C'est en son sein que c'est organisé la Revolution française. Autrefois appelé d'abord Club breton, son nouveau nom provient du couvent des jacobins ou il s'est installé en 1789 dans une salle louée par le couvent. Ce groupe est une société pensée qui c'est associé pendant la revolution Française qui est un groupe possendant un reseau remarquable.
