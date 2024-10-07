@@ -1,1 +1,0 @@
-Une personne s'engagent a mener a bien une [[revolution]]
