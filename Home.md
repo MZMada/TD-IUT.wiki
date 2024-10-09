@@ -1,1 +1,1 @@
-Voici une presentation de la vide de Napoleon
+Voici une presentation de la vie de [[Napoleon Ier]]
