@@ -8,7 +8,7 @@ Napoleon
 Sa vie
 
 * [Naissance](https://github.com/MZMada/TD-IUT/wiki/Naissance)
-** [Son lieux de naissance](https://github.com/MZMada/TD-IUT/wiki/Ajaccio)
+* [Son lieux de naissance](https://github.com/MZMada/TD-IUT/wiki/Ajaccio)
 * [La Revolution](https://github.com/MZMada/TD-IUT/wiki/Revolutionnaires)
 
 Sa famille
