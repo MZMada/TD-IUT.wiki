@@ -11,7 +11,7 @@
    * [Son lieux de naissance](https://github.com/MZMada/TD-IUT/wiki/Ajaccio)
 * [La Revolution](https://github.com/MZMada/TD-IUT/wiki/Revolutionnaires)
    * [Le club des Jacobins](https://github.com/MZMada/TD-IUT/wiki/Club-des-jacobins)
-* [Sa mort](https://github.com/MZMada/TD-IUT/wiki/mort)   _hjihio_
+* [Sa mort](https://github.com/MZMada/TD-IUT/wiki/mort)
    * [Son lieux de mort](https://github.com/MZMada/TD-IUT/wiki/Sainte-Helene)
 
 **Sa famille**
