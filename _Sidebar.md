@@ -19,3 +19,11 @@ Sa famille
 * [Son pere](https://github.com/MZMada/TD-IUT/wiki/Charles-Bonaparte)
 * [Sa mere](https://github.com/MZMada/TD-IUT/wiki/Maria-Letizia-Ramolino)
 
+Les definitions
+
+* [Une revolution](https://github.com/MZMada/TD-IUT/wiki/revolution)
+* [Un reformiste](https://github.com/MZMada/TD-IUT/wiki/reformistes)
+* [Un Sociologue](https://github.com/MZMada/TD-IUT/wiki/sociologue)
+* [James Chowing Davies](https://github.com/MZMada/TD-IUT/wiki/James-Chowing-Davies)
+
+
