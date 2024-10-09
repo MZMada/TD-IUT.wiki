@@ -1,0 +1,1 @@
+Un sociologue est une personne qui analyse le comportement des individus et des groupes et des relation au seins de ce meme groupes
