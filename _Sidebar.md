@@ -26,4 +26,8 @@ Les definitions
 * [Un Sociologue](https://github.com/MZMada/TD-IUT/wiki/sociologue)
 * [James Chowing Davies](https://github.com/MZMada/TD-IUT/wiki/James-Chowing-Davies)
 
+Les sources
 
+* [Wikipedia](https://en.wikipedia.org/wiki/Main_Page)
+* [Dictionnaires](https://www.larousse.fr)
+* [Versaille](https://www.chateauversailles.fr/decouvrir/histoire/grands-personnages/napoleon-ier)
