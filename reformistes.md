@@ -1,0 +1,1 @@
+Le reformist est une personne qui a tendence a etre en accord avec une reforme politique ou progressive
