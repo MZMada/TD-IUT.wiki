@@ -1,4 +1,4 @@
-Voici une presentation de la vie de [[Napoleon Ier]]
+Voici une presentation de la vie de https://github.com/MZMada/TD-IUT/wiki/Napoleon-Ier[Napoleon] Bonaparte
 
          ________
         /        \
