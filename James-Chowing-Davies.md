@@ -1,0 +1,1 @@
+James Chowing Davies etait un eminent [[sociologue]] americain et proffeseur de science a l'université de l'Oregon
