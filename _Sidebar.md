@@ -1,11 +1,11 @@
-NAPOLEON
+**NAPOLEON**
 -----------------------------------------------------
 
-Napoleon
+**Napoleon**
 
 * [Napoleon Ier](https://github.com/MZMada/TD-IUT/wiki/Napoleon-Ier)
 
-Sa vie
+**Sa vie**
 
 * [Naissance](https://github.com/MZMada/TD-IUT/wiki/Naissance)
    * [Son lieux de naissance](https://github.com/MZMada/TD-IUT/wiki/Ajaccio)
@@ -14,19 +14,19 @@ Sa vie
 * [Sa mort](https://github.com/MZMada/TD-IUT/wiki/mort)
    * [Son lieux de mort](https://github.com/MZMada/TD-IUT/wiki/Sainte-Helene)
 
-Sa famille
+**Sa famille**
 
 * [Son pere](https://github.com/MZMada/TD-IUT/wiki/Charles-Bonaparte)
 * [Sa mere](https://github.com/MZMada/TD-IUT/wiki/Maria-Letizia-Ramolino)
 
-Les definitions
+**Les definitions**
 
 * [Une revolution](https://github.com/MZMada/TD-IUT/wiki/revolution)
 * [Un reformiste](https://github.com/MZMada/TD-IUT/wiki/reformistes)
 * [Un Sociologue](https://github.com/MZMada/TD-IUT/wiki/sociologue)
 * [James Chowing Davies](https://github.com/MZMada/TD-IUT/wiki/James-Chowing-Davies)
 
-Les sources
+**Les sources**
 
 * [Wikipedia](https://en.wikipedia.org/wiki/Main_Page)
 * [Dictionnaires](https://www.larousse.fr)
