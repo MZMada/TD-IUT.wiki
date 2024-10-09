@@ -10,6 +10,8 @@ Sa vie
 * [Naissance](https://github.com/MZMada/TD-IUT/wiki/Naissance)
    * [Son lieux de naissance](https://github.com/MZMada/TD-IUT/wiki/Ajaccio)
 * [La Revolution](https://github.com/MZMada/TD-IUT/wiki/Revolutionnaires)
+* [Sa mort]()
+   * [Son lieux de mort](https://github.com/MZMada/TD-IUT/wiki/Sainte-Helene)
 
 Sa famille
 
