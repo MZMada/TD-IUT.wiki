@@ -1,10 +1,34 @@
-= 📜 Présentation de la Vie de '''Napoléon Ier''' =
+= 🏛️ Accueil du Wiki Napoléon =
 
-Bienvenue sur ce wiki dédié à la vie fascinante de '''Napoléon Ier'''. Vous y découvrirez de nombreuses sections thématiques qui explorent en profondeur les différents aspects de sa vie, de ses conquêtes militaires à ses réformes politiques.
+Bienvenue sur se wiki dédié à '''Napoléon Ier''', une figure emblématique de l’histoire française. Découvrez avec nous les différents aspects de sa vie, de sa naissance jusqu'à sa mort. Explorez les catégories ci-dessous pour en savoir plus.
 
-== 🗂️ Catégories Disponibles ==
+== 🧑 Présentation ==
 
-* '''[[Sources]]''' : Consultez toutes les références historiques et les sources utilisées pour créer ce wiki.
-* '''[[Dessins]]''' : Plongez dans notre galerie d'illustrations créées par la communauté en ligne, mettant en image des moments clés de la vie de Napoléon.
+* '''[[Napoleon]]''' : Une introduction générale sur Napoléon.
+* '''[[Napoleon Ier]]''' : Détails sur sa vie et son parcours.
 
-Profitez de votre lecture et laissez-vous emporter par l'histoire !
+== 📜 Sa Vie ==
+
+* '''[[Naissance]]''' : Informations sur sa date de naissance et son lieu de naissance.
+* '''[[La Revolution|La Révolution]]''' : Son rôle durant la Révolution française, et son engagement au '''[[Le club des Jacobins|Club des Jacobins]]'''.
+* '''[[Sa Mort|Mort]]''' : Les circonstances de sa mort et son lieu de décès.
+* '''[[Sa famille]]''' : Ses liens familiaux :
+  * '''[[Son pere|Son père]]'''
+  * '''[[Sa mere|Sa mère]]'''
+
+== 📚 Les Définitions ==
+
+* '''[[Une revolution|Révolution]]''' : Définition de la revolution.
+* '''[[Un reformiste|Réformiste]]''' : Comprendre ce qu’est un réformiste.
+* '''[[Un Sociologue|Sociologue]]''' : Explication du terme.
+* '''[[James Chowing Davies]]''' : Présentation de ce sociologue.
+
+== 📖 Les Sources ==
+
+* '''[[Wikipedia]]''' : Références de Wikipédia.
+* '''[[Dictionnaires]]''' : Sources de dictionnaires.
+* '''[[Versaille]]''' : Informations des archives de Versailles.
+
+== 🎨 Les Dessins ==
+
+* '''[[Dessins]]''' : Illustrations créées par la communauté.
