@@ -16,9 +16,9 @@ Bienvenue sur se wiki dédié à '''Napoléon Ier''', une figure emblématique d
 
 == 📚 Les Définitions ==
 
-* '''[[Une revolution|Révolution]]''' : Définition de la revolution.
-* '''[[Un reformiste|Réformiste]]''' : Comprendre ce qu’est un réformiste.
-* '''[[Un Sociologue|Sociologue]]''' : Explication du terme.
+* '''[[revolution]]''' : Définition de la revolution.
+* '''[[reformistes]]''' : Comprendre ce qu’est un réformiste.
+* '''[[sociologue]''' : Explication du terme.
 * '''[[James Chowing Davies]]''' : Présentation de ce sociologue.
 
 == 📖 Les Sources ==
