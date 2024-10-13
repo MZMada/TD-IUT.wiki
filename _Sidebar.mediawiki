@@ -47,7 +47,7 @@
 
     <h3 style="color: #007bff;">Les sources</h3>
     <ul style="list-style-type: none; padding: 0;">
-        <li><a href="https://en.wikipedia.org/wiki/Main_Page" style="text-decoration: none; color: #007bff;">🌍 Wikipedia</a></li>
+        <li><a href="https://github.com/MZMada/TD-IUT/wiki/🌐-wikipedia" style="text-decoration: none; color: #007bff;">🌍 Wikipedia</a></li>
         <li><a href="https://www.larousse.fr" style="text-decoration: none; color: #007bff;">📚 Dictionnaires</a></li>
         <li><a href="https://www.chateauversailles.fr/decouvrir/histoire/grands-personnages/napoleon-ier" style="text-decoration: none; color: #007bff;">🏰 Versailles</a></li>
     </ul>
