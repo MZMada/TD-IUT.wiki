@@ -23,7 +23,7 @@ Bienvenue sur se wiki dédié à '''Napoléon Ier''', une figure emblématique d
 
 == 📖 Les Sources ==
 
-* '''[https://en.wikipedia.org/wiki/Main_Page 🌐 Wikipedia]''' : Références de Wikipédia.
+* '''[[🌐 wikipedia]]''' : Références de Wikipédia.
 * '''[https://www.larousse.fr 🌐 Dictionnaires]''' : Sources de dictionnaires.
 * '''[https://www.chateauversailles.fr/decouvrir/histoire/grands-personnages/napoleon-ier 🌐 Versaille]''' : Informations des archives de Versailles.
 
