@@ -10,7 +10,7 @@ Bienvenue sur se wiki dédié à '''Napoléon Ier''', une figure emblématique d
 
 * '''[[Naissance]]''' : Informations sur sa date de naissance et son lieu de naissance.
 * '''[[Revolutionnaires]]''' : Son rôle durant la Révolution française, et son engagement au '''[[Club des jacobins]]'''.
-* '''[[Sa Mort|Mort]]''' : Les circonstances de sa mort et son lieu de décès.
+* '''[[mort]]''' : Les circonstances de sa mort et son lieu de décès.
 * '''[[Sa famille]]''' : Ses liens familiaux :
   * '''[[Son pere|Son père]]'''
   * '''[[Sa mere|Sa mère]]'''
