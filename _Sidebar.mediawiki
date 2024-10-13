@@ -1,0 +1,59 @@
+<div style="width: 250px; font-family: Arial, sans-serif; background-color: #f8f9fa; padding: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1);">
+    <h2 style="text-align: center; color: #333;">NAPOLEON</h2>
+    <hr style="border: 1px solid #007bff;">
+    
+    <h3 style="color: #007bff;">HOME</h3>
+    <ul style="list-style-type: none; padding: 0;">
+        <li><a href="https://github.com/MZMada/TD-IUT/wiki/Home" style="text-decoration: none; color: #007bff;">🏠 Présentation</a></li>
+    </ul>
+    
+    <h3 style="color: #007bff;">Napoleon</h3>
+    <ul style="list-style-type: none; padding: 0;">
+        <li><a href="https://github.com/MZMada/TD-IUT/wiki/Napoleon-Ier" style="text-decoration: none; color: #007bff;">👑 Napoleon Ier</a></li>
+    </ul>
+    
+    <h3 style="color: #007bff;">Sa vie</h3>
+    <ul style="list-style-type: none; padding: 0;">
+        <li><a href="https://github.com/MZMada/TD-IUT/wiki/Naissance" style="text-decoration: none; color: #007bff;">🎂 Naissance</a>
+            <ul style="list-style-type: none; padding-left: 20px;">
+                <li><a href="https://github.com/MZMada/TD-IUT/wiki/Ajaccio" style="text-decoration: none; color: #007bff;">📍 Son lieu de naissance</a></li>
+            </ul>
+        </li>
+        <li><a href="https://github.com/MZMada/TD-IUT/wiki/Revolutionnaires" style="text-decoration: none; color: #007bff;">🗡️ La Révolution</a>
+            <ul style="list-style-type: none; padding-left: 20px;">
+                <li><a href="https://github.com/MZMada/TD-IUT/wiki/Club-des-jacobins" style="text-decoration: none; color: #007bff;">👥 Le club des Jacobins</a></li>
+            </ul>
+        </li>
+        <li><a href="https://github.com/MZMada/TD-IUT/wiki/mort" style="text-decoration: none; color: #007bff;">⚰️ Sa mort</a>
+            <ul style="list-style-type: none; padding-left: 20px;">
+                <li><a href="https://github.com/MZMada/TD-IUT/wiki/Sainte-Helene" style="text-decoration: none; color: #007bff;">🏝️ Son lieu de mort</a></li>
+            </ul>
+        </li>
+    </ul>
+
+    <h3 style="color: #007bff;">Sa famille</h3>
+    <ul style="list-style-type: none; padding: 0;">
+        <li><a href="https://github.com/MZMada/TD-IUT/wiki/Charles-Bonaparte" style="text-decoration: none; color: #007bff;">👨‍👩‍👦 Son père</a></li>
+        <li><a href="https://github.com/MZMada/TD-IUT/wiki/Maria-Letizia-Ramolino" style="text-decoration: none; color: #007bff;">👩 Sa mère</a></li>
+    </ul>
+
+    <h3 style="color: #007bff;">Les définitions</h3>
+    <ul style="list-style-type: none; padding: 0;">
+        <li><a href="https://github.com/MZMada/TD-IUT/wiki/revolution" style="text-decoration: none; color: #007bff;">📜 Une révolution</a></li>
+        <li><a href="https://github.com/MZMada/TD-IUT/wiki/reformistes" style="text-decoration: none; color: #007bff;">🛠️ Un réformiste</a></li>
+        <li><a href="https://github.com/MZMada/TD-IUT/wiki/sociologue" style="text-decoration: none; color: #007bff;">🧑‍🎓 Un sociologue</a></li>
+        <li><a href="https://github.com/MZMada/TD-IUT/wiki/James-Chowing-Davies" style="text-decoration: none; color: #007bff;">👨‍🏫 James Chowing Davies</a></li>
+    </ul>
+
+    <h3 style="color: #007bff;">Les sources</h3>
+    <ul style="list-style-type: none; padding: 0;">
+        <li><a href="https://en.wikipedia.org/wiki/Main_Page" style="text-decoration: none; color: #007bff;">🌍 Wikipedia</a></li>
+        <li><a href="https://www.larousse.fr" style="text-decoration: none; color: #007bff;">📚 Dictionnaires</a></li>
+        <li><a href="https://www.chateauversailles.fr/decouvrir/histoire/grands-personnages/napoleon-ier" style="text-decoration: none; color: #007bff;">🏰 Versailles</a></li>
+    </ul>
+
+    <h3 style="color: #007bff;">Les dessins</h3>
+    <ul style="list-style-type: none; padding: 0;">
+        <li><a href="https://github.com/MZMada/TD-IUT/wiki/dessins" style="text-decoration: none; color: #007bff;">🎨 Dessins</a></li>
+    </ul>
+</div>
